@@ -1,0 +1,63 @@
+/* evaluacion_desempeno/static/src/css/styles.css */
+/* Estilos específicos solo para la vista Kanban de Evaluación de Desempeño */
+
+.evaluacion_desempeno_kanban {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 6px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    min-height: 160px;
+}
+
+/* Separación entre campos */
+.evaluacion_desempeno_kanban > div {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Cabecera (título de la evaluación) */
+.evaluacion_desempeno_kanban > div:first-child {
+    background-color: #009688; /* Verde corporativo HR */
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    margin: -10px -10px 10px -10px;
+}
+
+/* Título */
+.evaluacion_desempeno_kanban strong {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Texto general */
+.evaluacion_desempeno_kanban span {
+    font-size: 14px;
+}
+
+/* Puntuación destacada */
+.evaluacion_desempeno_kanban .score {
+    font-weight: bold;
+    color: #3f51b5;
+}
+
+/* Estados visuales */
+.evaluacion_desempeno_kanban .state-pending {
+    color: #ff9800;
+    font-weight: bold;
+}
+
+.evaluacion_desempeno_kanban .state-in-progress {
+    color: #2196f3;
+    font-weight: bold;
+}
+
+.evaluacion_desempeno_kanban .state-done {
+    color: #4caf50;
+    font-weight: bold;
+}
